@@ -1,3 +1,5 @@
+> **📦 통합됨**: 이 저장소는 [pinklab-ansible](https://github.com/ssseohyeon/pinklab-ansible) 모노레포의 `omx/` 폴더로 통합되었다 (2026-12-11). 수정은 모노레포에서만 하며, 여기는 이력 보관용(읽기 전용)이다.
+
 # OMX 임피던스·텔레오퍼레이션 PC Ansible 셋업
 
 `교육/창원교육/new_OMX/OMX-이관-통합가이드.md` 의 ②~⑥을 자동화하고,
